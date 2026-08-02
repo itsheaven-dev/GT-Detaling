@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🚗 GT-Detailing — Auto Mechanics & Detailing Studio (Chisinau, Moldova)
+# <img src="https://github.com/itsheaven-dev/GT-Detaling/blob/main/img/logo.jpg?raw=true" width="100"> GT-Detailing — Auto Mechanics & Detailing Studio (Chisinau, Moldova)
 
   <p>
     Custom multi-page website developed for an auto service and detailing center based in Chisinau, Moldova.
