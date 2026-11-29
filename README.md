@@ -20,7 +20,7 @@
 
 Website for GT Detaling, a studio in Chisinau that does window tinting, paint and interior protection and soundproofing. Each service has its own page. Freelance project.
 
-Site language: Russian.
+Site language: English.
 
 ## Pages
 
